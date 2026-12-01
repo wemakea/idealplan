@@ -13,6 +13,8 @@
 <meta property="og:description" content="행사용 대여부터 상설용 구매까지, 이동식 화장실은 이상기획.">
 <meta property="og:image" content="https://idealplan.co.kr/toilet/img/real-exterior.jpg">
 <meta property="og:url" content="https://idealplan.co.kr/toilet/">
+<script src="//wcs.naver.net/wcslog.js"></script>
+<script>if(!window.wcs_add)window.wcs_add={};wcs_add["wa"]="s_20e7b8c37068";if(window.wcs){wcs.inflow("idealplan.co.kr");wcs_do();}function nvConv(t){try{if(window.wcs){wcs_add["wa"]="s_20e7b8c37068";wcs.trans({type:t});}}catch(e){}}</script>
 <!-- Google tag (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FL4F1RGE4T"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FL4F1RGE4T');</script>
@@ -532,7 +534,7 @@ var CONFIG = {
   /* 전환 추적: 네이버/카카오 스크립트를 넣은 뒤 아래가 자동 호출됩니다 */
   function track(kind){
     try { if (window.gtag) { gtag('event','generate_lead',{method:kind, page_location: location.href}); } } catch(e){}
-    try { if (window.wcs && window.wcs.trans) { window._nasa = window._nasa || {}; window._nasa["cnv"] = wcs.cnv("4", "1"); wcs_do(window._nasa); } } catch(e){}
+    try { var nv = {call:"custom002", sms:"custom004", kakao:"custom001", form:"lead"}[kind]; if (nv && window.nvConv) nvConv(nv); } catch(e){}
     try { if (window.kakaoPixel && window.KAKAO_PIXEL_ID) { kakaoPixel(window.KAKAO_PIXEL_ID).participation(kind); } } catch(e){}
   }
   document.querySelectorAll(".js-call").forEach(function(a){ a.addEventListener("click", function(){ track("call"); }); });
