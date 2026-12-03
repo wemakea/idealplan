@@ -207,3 +207,9 @@ section{padding-block:80px}
 .lineup .pbody{padding:12px}.lineup .pbody b{font-size:15px}.lineup .pdesc{display:none}.lineup .pbody em{font-size:13px}
 .scale th{width:auto;display:block;padding-bottom:4px;border-bottom:0}.scale td{display:block;padding-top:0}
 }
+/* footer more info */
+.f-more{border:0;margin:2px 0 4px}
+.f-more summary{display:inline-block;font-size:13px;font-weight:600;color:#8a8a8a;padding:0;cursor:pointer}
+.f-more summary::after{content:" +";position:static;font-size:13px;color:#8a8a8a}
+.f-more[open] summary::after{content:" −"}
+.f-more p{padding:4px 0 0;font-size:13px}
