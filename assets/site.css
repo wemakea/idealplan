@@ -145,3 +145,6 @@ section{padding-block:80px}
 .steps{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* hero photo */
+.hero[data-bg]{background:#000 var(--bg) center/cover no-repeat}
+.hero[data-bg]::before{background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
