@@ -11,6 +11,24 @@
 - [물품 렌탈](https://idealplan.co.kr/rental/): 행사 텐트·캐노피, 테이블·의자, 동시통역 장비, 무선 가이드 수신기, 발전차(100kW급, 기사·연료 포함), 냉난방기
 - [소규모 행사](https://idealplan.co.kr/event/): 운동회, 레크리에이션, 오픈 행사, 야유회 — MC·진행자 포함, 음향·텐트·용품 함께
 
+## 품목별 상세
+- [행사 음향](https://idealplan.co.kr/stage/sound/): 스피커, 믹싱 콘솔, 무선 마이크를 행사장에 맞춰 고르고 음향 오퍼레이터가 끝까지 지킵니다.
+- [조명·무빙 라이트](https://idealplan.co.kr/stage/lighting/): 입장, 시상, 공연처럼 장면이 바뀔 때마다 조명으로 분위기를 나눕니다.
+- [LED 스크린·영상](https://idealplan.co.kr/stage/led/): 공간 밝기와 객석 거리에 맞춰 LED·프로젝터·모니터 중 알맞은 화면을 고르고 현장 송출까지 맡습니다.
+- [무대·트러스](https://idealplan.co.kr/stage/truss/): 단상과 무대, 조명·LED를 거는 트러스를 행사장 동선에 맞게 세우고 철수까지 마칩니다.
+- [특수효과](https://idealplan.co.kr/stage/sfx/): CO2, 버블, 스노우, 컨페티처럼 결정적인 순간을 살리는 효과를 행사장 규정과 안전 기준에 맞춰 준비합니다.
+- [야외 축제 무대 묶음](https://idealplan.co.kr/stage/outdoor/): 야외 무대에 필요한 음향·조명·LED·트러스·전기를 한 번에 엮고, 바람과 비에 대비한 기준까지 정해 운영합니다.
+- [행사 텐트](https://idealplan.co.kr/rental/tent/): 부스용 캐노피와 넓은 그늘을 만드는 몽골 텐트를 배치도에 맞게 세우고 단단히 고정합니다.
+- [테이블·의자](https://idealplan.co.kr/rental/table-chair/): 객석, 식사, 등록 데스크에 필요한 테이블과 의자를 좌석 배치에 맞춰 깔아 둡니다.
+- [동시통역 장비](https://idealplan.co.kr/rental/interpretation/): 국제회의·포럼에 통역 부스와 송수신기를 설치하고 현장에서 운영합니다.
+- [무선 가이드 수신기](https://idealplan.co.kr/rental/guide-receiver/): 가이드의 목소리를 참가자 귀에 바로 전하는 무선 송수신기입니다. 투어·견학용으로도, 간이 통역용으로도 씁니다.
+- [발전차](https://idealplan.co.kr/rental/generator/): 전기가 없는 야외 무대와 축제장에 100kW급 발전차를 보냅니다. 기사와 연료를 포함해 운영합니다.
+- [냉난방기](https://idealplan.co.kr/rental/heater-cooler/): 여름엔 이동식 에어컨, 겨울엔 히터를 전기 용량과 연료 방식에 맞춰 준비합니다.
+- [운동회](https://idealplan.co.kr/event/sports-day/): 학교·유치원, 아파트·마을, 회사 운동회를 참가자에 맞는 경기와 게임으로 꾸립니다. MC·진행자 포함.
+- [레크리에이션](https://idealplan.co.kr/event/recreation/): 야유회, 워크숍, 가족 행사, 송년 모임에 맞춰 레크리에이션 MC와 게임을 구성해 분위기를 띄웁니다.
+- [오픈 행사](https://idealplan.co.kr/event/opening/): 매장·지점 오픈, 개관식, 준공식을 꾸립니다. 무대·음향, 테이프 커팅, 진행자를 한 번에 준비합니다.
+- [야유회](https://idealplan.co.kr/event/picnic/): 회사·단체 야유회의 장소 세팅과 프로그램을 맡습니다. 그늘막·테이블·음향을 깔고 MC가 게임을 진행합니다.
+
 ## 이동식 화장실 (별도 담당)
 - [이동식 화장실 대여·판매](https://idealplan.co.kr/toilet/): 판넬형 1조·3조, 중소형·대형 모바일, 컨테이너형, 장애인 전용. 전국 운송·설치. 문의 전화·문자 010-7292-0086 / 카카오톡 채널 '이상기획' (https://pf.kakao.com/_pEmvX/chat)
 - [이동식 화장실 가이드](https://idealplan.co.kr/toilet/guide/): 칸 수 계산, 종류 비교, 대여·구매, 비용 요인, 설치 조건, 관련 법
