@@ -1,43 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://idealplan.co.kr/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://idealplan.co.kr/stage/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://idealplan.co.kr/rental/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://idealplan.co.kr/event/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://idealplan.co.kr/toilet/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>1.0</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/how-many.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/types.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/rent-vs-buy.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/cost.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/install.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://idealplan.co.kr/toilet/guide/law.html</loc>
     <lastmod>2026-11-24</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>
