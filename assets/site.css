@@ -148,3 +148,62 @@ section{padding-block:80px}
 /* hero photo */
 .hero[data-bg]{background:#000 var(--bg) center/cover no-repeat}
 .hero[data-bg]::before{background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.85) 100%)}
+/* product cards */
+.pcards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.pcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);transition:border-color .2s,transform .2s,box-shadow .2s}
+.pcard:hover{border-color:var(--ink);transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.pimg{display:block;aspect-ratio:3/2;overflow:hidden;background:#f2f1ec}
+.pimg img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.pcard:hover .pimg img{transform:scale(1.04)}
+.pbody{display:flex;flex-direction:column;gap:6px;padding:20px 22px 22px;flex:1}
+.pbody .num{font-family:var(--en);font-weight:800;font-size:12px;color:var(--muted);letter-spacing:.06em}
+.pbody b{font-size:19px;color:var(--ink);letter-spacing:-.03em}
+.pdesc{font-size:14px;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pbody em{font-style:normal;font-weight:700;color:var(--ink);font-size:14px;margin-top:6px}
+.lineup h3{font-size:18px;color:var(--ink);margin:52px 0 -20px;letter-spacing:-.02em}
+.lineup h3:first-child{margin-top:36px}
+.lineup .pcards{grid-template-columns:repeat(4,1fr);gap:14px}
+.lineup .pdesc{-webkit-line-clamp:2;font-size:13px}
+.lineup .pbody{padding:16px 16px 18px}.lineup .pbody b{font-size:17px}
+/* item page */
+.item-hero{padding-bottom:90px}
+.crumb{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:#bdbdbd;margin-bottom:16px}
+.crumb a:hover{color:#fff}.crumb b{color:var(--accent);font-weight:700}
+.item-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:start}
+.item-fig{margin:0;border:1px solid var(--line);background:#f2f1ec}
+.item-fig img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.item-intro p{font-size:15.5px}
+.item-intro h3{font-size:15px;color:var(--ink);margin:26px 0 10px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:14px;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:6px 12px}
+.inc{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:36px}
+.inc li{background:#fff;padding:24px;display:grid;gap:6px;border-top:3px solid var(--ink)}
+.inc b{color:var(--ink);font-size:17px}
+.inc span{font-size:14px}
+.scale{width:100%;border-collapse:collapse;margin-top:32px;border-top:1px solid var(--ink)}
+.scale th,.scale td{text-align:left;padding:20px 12px 20px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+.scale th{width:32%;color:var(--ink);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.flow{list-style:none;counter-reset:f;margin-top:32px;display:grid;gap:0;border-top:1px solid var(--line-d)}
+.flow li{counter-increment:f;display:flex;gap:18px;padding:18px 0;border-bottom:1px solid var(--line-d);font-size:15px}
+.flow li::before{content:"0" counter(f);font-family:var(--en);font-weight:800;color:var(--accent);flex:none}
+.ask{list-style:none;margin-top:32px;display:grid;gap:12px}
+.ask li{position:relative;padding-left:30px;font-size:15px;color:#e5e5e5}
+.ask li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border:2px solid var(--accent)}
+.ask-note{margin-top:22px;font-size:14px;color:#9a9a9a}
+.faq-list.light{border-top-color:var(--line)}
+.faq-list.light details{border-bottom-color:var(--line)}
+.faq-list.light summary{color:var(--ink)}
+.pcards.three{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.lineup .pcards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:899px){
+.pcards,.pcards.three{grid-template-columns:1fr 1fr}
+.item-grid,.two{grid-template-columns:1fr;gap:36px}
+.inc{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+.pcards,.pcards.three,.inc{grid-template-columns:1fr}
+.lineup .pcards{grid-template-columns:1fr 1fr;gap:10px}
+.lineup .pbody{padding:12px}.lineup .pbody b{font-size:15px}.lineup .pdesc{display:none}.lineup .pbody em{font-size:13px}
+.scale th{width:auto;display:block;padding-bottom:4px;border-bottom:0}.scale td{display:block;padding-top:0}
+}
