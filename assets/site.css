@@ -251,3 +251,6 @@ section{padding-block:80px}
 .case em{font-style:normal;font-weight:700;color:var(--ink);font-size:14px;margin-top:4px}
 @media (max-width:899px){.cases{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.cases{grid-template-columns:1fr;gap:10px}.case{padding:18px}}
+/* exactly 4 cards: one full row on PC */
+@media (min-width:1001px){.lineup .pcards:has(> .pcard:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}
+@media (min-width:900px){.pcards:not(.lineup .pcards):has(> .pcard:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
