@@ -23,6 +23,7 @@
 - [테이블·의자](https://idealplan.co.kr/rental/table-chair/): 객석, 식사, 등록 데스크에 필요한 테이블과 의자를 좌석 배치에 맞춰 깔아 둡니다.
 - [동시통역 장비](https://idealplan.co.kr/rental/interpretation/): 국제회의·포럼에 통역 부스와 송수신기를 설치하고 현장에서 운영합니다.
 - [발전차](https://idealplan.co.kr/rental/generator/): 전기가 없는 야외 무대와 축제장에 100kW급 발전차를 보냅니다. 기사와 연료를 포함해 운영합니다.
+- [냉난방기](https://idealplan.co.kr/rental/heater-cooler/): 여름엔 이동식 에어컨, 겨울엔 히터를 전기 용량과 연료 방식에 맞춰 준비합니다.
 - [운동회](https://idealplan.co.kr/event/sports-day/): 학교·유치원, 아파트·마을, 동호회 운동회를 100명 안팎 규모로, 참가자에 맞는 경기와 게임으로 꾸립니다. MC·진행자 포함.
 - [레크리에이션](https://idealplan.co.kr/event/recreation/): 야유회, 가족 행사, 송년 모임 등 100명 안팎 모임에 맞춰 레크리에이션 MC와 게임을 구성해 분위기를 띄웁니다.
 - [야유회](https://idealplan.co.kr/event/picnic/): 부서·단체 야유회(100명 안팎)의 장소 세팅과 프로그램을 맡습니다. 그늘막·테이블·음향을 깔고 MC가 게임을 진행합니다.
