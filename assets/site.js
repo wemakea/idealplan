@@ -10,4 +10,5 @@
   document.querySelectorAll(".js-sms").forEach(function(a){ a.href=href; a.addEventListener("click",function(){track("sms");}); });
   document.querySelectorAll(".js-call").forEach(function(a){ a.addEventListener("click",function(){track("call");}); });
   document.querySelectorAll(".js-mail").forEach(function(a){ a.addEventListener("click",function(){track("mail");}); });
+  document.querySelectorAll("footer p").forEach(function(p){ Array.prototype.slice.call(p.childNodes).forEach(function(n){ if(n.nodeType!==3) return; var t=n.nodeValue, m=t.match(/\d{3}-\d{2,4}-\d{4,5}/); if(!m) return; var sp=document.createElement("span"); sp.className="nw"; sp.textContent=m[0]; var rest=n.splitText(m.index); rest.nodeValue=rest.nodeValue.slice(m[0].length); p.insertBefore(sp,rest); }); });
 })();

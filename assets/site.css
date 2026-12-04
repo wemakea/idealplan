@@ -237,3 +237,7 @@ section{padding-block:80px}
 .final .btn-call:hover{background:#f0b200}
 .steps li{border-top:3px solid var(--accent);margin-top:-1px}
 .eyebrow::before{content:"";display:inline-block;width:18px;height:3px;background:var(--accent);vertical-align:middle;margin:-3px 10px 0 0}
+/* lone last card spans full row on 2-col */
+@media (max-width:1000px){.lineup .pcard:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.lineup .pcard:last-child:nth-child(odd) .pimg{width:calc(50% - 5px);flex:none;aspect-ratio:auto}}
+@media (min-width:561px) and (max-width:899px){.pcards .pcard:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.pcards .pcard:last-child:nth-child(odd) .pimg{width:calc(50% - 10px);flex:none;aspect-ratio:auto}}
+.nw{white-space:nowrap}
