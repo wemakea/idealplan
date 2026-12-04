@@ -213,3 +213,11 @@ section{padding-block:80px}
 .f-more summary::after{content:" +";position:static;font-size:13px;color:#8a8a8a}
 .f-more[open] summary::after{content:" −"}
 .f-more p{padding:4px 0 0;font-size:13px}
+.area{padding-top:48px;padding-bottom:48px}
+.areas{display:grid;grid-template-columns:120px 1fr;gap:10px 18px;margin-top:22px;font-size:14px}
+.areas dt{font-weight:800;color:var(--ink)}
+.areas dd{color:var(--muted);line-height:1.75;margin:0}
+@media(max-width:640px){.areas{grid-template-columns:1fr;gap:4px}.areas dd{margin-bottom:10px}}
+.area-line{font-size:14px;color:var(--muted);line-height:1.7}
+.area-line b{color:var(--ink);margin-right:8px}
+.area-line a{margin-left:8px;white-space:nowrap}
