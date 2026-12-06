@@ -38,7 +38,8 @@
 
 ## 이동식 화장실 (별도 담당)
 - [이동식 화장실 대여·판매](https://idealplan.co.kr/toilet/): 판넬형 1조·3조, 중소형·대형 모바일, 컨테이너형, 장애인 전용. 전국 운송·설치. 문의 전화·문자 010-7292-0086 / 카카오톡 채널 '이상기획' (https://pf.kakao.com/_pEmvX/chat)
-- [이동식 화장실 가이드](https://idealplan.co.kr/toilet/guide/): 칸 수 계산, 종류 비교, 대여·구매, 비용 요인, 설치 조건, 관련 법
+- [이동식 화장실 가이드](https://idealplan.co.kr/toilet/guide/): 칸 수 계산, 종류 비교, 대여·구매, 비용 요인, 설치 조건, 관련 법, 축제 준비 순서
+- [축제 이동식 화장실 준비](https://idealplan.co.kr/toilet/guide/festival.html): 지자체·장소 확인 → 배치도 → 구역별 수량·모델 → 설치·철거 일정 → 행사 중 청소·소모품·오수 관리 → 수거, 자주 놓치는 것과 체크리스트
 
 ## 함께 일하는 곳
 - 행사 인력·공연·아티스트 섭외는 메이커팀(https://makeateam.co.kr/)이 맡습니다.
