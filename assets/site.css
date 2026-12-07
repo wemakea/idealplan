@@ -254,3 +254,9 @@ section{padding-block:80px}
 /* exactly 4 cards: one full row on PC */
 @media (min-width:1001px){.lineup .pcards:has(> .pcard:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}
 @media (min-width:900px){.pcards:not(.lineup .pcards):has(> .pcard:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
+/* SERVICE tiles: 4 tiles → 4 in a row on wide PC, 2x2 on narrow PC */
+@media (min-width:900px){.tiles:has(> .tile:nth-child(4):last-child){grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.tiles:has(> .tile:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}
+/* header menu: 5 items fit on phone width without cutting off */
+@media (max-width:640px){.menu{gap:14px}.menu a{font-size:13px}}
+@media (max-width:374px){.menu{gap:10px}}
